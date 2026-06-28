@@ -1,0 +1,1 @@
+# LifeSphere AI — FastAPI Backend
